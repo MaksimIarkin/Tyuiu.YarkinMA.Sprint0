@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.YarkinMA.Sprint0.Task1.V0/Tyuiu.YarkinMA.Sprint0.Task1.V0.vcxproj" Id="37f8a1e9-4ccb-4510-a7d1-eba7785bc473" />
+  </Folder>
+</Solution>

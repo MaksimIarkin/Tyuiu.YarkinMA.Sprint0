@@ -3,6 +3,6 @@
 
 int main()
 {
-    std::cout << "Task2: 2 + 3 = " << Add(2, 3) << '\n';
+    std::cout << GetGreeting() << '\n';
     return 0;
 }

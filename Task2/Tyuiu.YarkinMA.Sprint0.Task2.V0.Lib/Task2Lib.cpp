@@ -1,6 +1,6 @@
 #include "Task2Lib.h"
 
-int Add(int left, int right) noexcept
+std::string GetGreeting()
 {
-    return left + right;
+    return "Hello, World!";
 }

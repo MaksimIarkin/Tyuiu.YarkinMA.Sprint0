@@ -1,3 +1,5 @@
 #pragma once
 
-int Add(int left, int right) noexcept;
+#include <string>
+
+std::string GetGreeting();

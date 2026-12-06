@@ -19,5 +19,10 @@
   <Folder Name="/Task4/">
     <Project Path="Task4/Tyuiu.YarkinMA.Sprint0.Task4.V3/Tyuiu.YarkinMA.Sprint0.Task4.V3.vcxproj" Id="{24F3949C-6400-4E0B-9D50-AE619CEB0D50}" />
   </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Task5/Tyuiu.YarkinMA.Sprint0.Task5.V3/Tyuiu.YarkinMA.Sprint0.Task5.V3/Tyuiu.YarkinMA.Sprint0.Task5.V3.vcxproj" Id="{A98E05A4-3DA1-4BEB-B6F6-B81D5E09A007}" />
+    <Project Path="Task5/Tyuiu.YarkinMA.Sprint0.Task5.V3.Lib/Tyuiu.YarkinMA.Sprint0.Task5.V3.Lib.vcxproj" Id="{B47389B3-7D65-4E77-8A20-3E2320A0B1EC}" />
+    <Project Path="Task5/Tyuiu.YarkinMA.Sprint0.Task5.V3.Test/Tyuiu.YarkinMA.Sprint0.Task5.V3.Test.vcxproj" Id="{1B40F344-EF8D-4AC0-AC9A-940CB1B1FB54}" />
+  </Folder>
 </Solution>
 
